@@ -1,0 +1,24 @@
+{
+  "name": "kampar-mba-mis-behavioral-skills",
+  "owner": {
+    "name": "kampar",
+    "url": "https://github.com/kampar"
+  },
+  "metadata": {
+    "description": "MBA & MIS Behavioral Leadership Skills Marketplace by kampar",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mba-mis-behavioral-skills",
+      "source": "./",
+      "description": "Four modular behavioral consulting skills (SCARF Change Architect, Kahneman Decision Auditor, Cialdini Pitch Optimizer, Crucial Dialogue Coach) with executive templates and .docx/.xlsx export scripts.",
+      "version": "1.0.0",
+      "author": {
+        "name": "kampar"
+      },
+      "repository": "https://github.com/kampar/mba-mis-behavioral-skills",
+      "license": "MIT"
+    }
+  ]
+}

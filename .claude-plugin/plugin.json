@@ -1,0 +1,23 @@
+{
+  "name": "mba-mis-behavioral-skills",
+  "version": "1.0.0",
+  "description": "Modular behavioral science skills for MBA, MIS, and management consulting: David Rock (SCARF), Daniel Kahneman (Pre-Mortem & Cognitive Biases), Robert Cialdini (7 Persuasion Levers), and Crucial Conversations (STATE).",
+  "author": {
+    "name": "kampar",
+    "url": "https://github.com/kampar"
+  },
+  "repository": "https://github.com/kampar/mba-mis-behavioral-skills",
+  "license": "MIT",
+  "keywords": [
+    "mba",
+    "mis",
+    "consulting",
+    "behavioral-science",
+    "change-management",
+    "scarf",
+    "kahneman",
+    "cialdini",
+    "crucial-conversations"
+  ],
+  "skills": "./skills/"
+}
