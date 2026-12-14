@@ -5,15 +5,15 @@
     "url": "https://github.com/kampar"
   },
   "metadata": {
-    "description": "MBA & MIS Behavioral Leadership Skills Marketplace by kampar",
-    "version": "1.0.0"
+    "description": "Consulting skills for MBA and MIS practitioners, by kampar",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "mba-mis-behavioral-skills",
       "source": "./",
-      "description": "Four modular behavioral consulting skills (SCARF Change Architect, Kahneman Decision Auditor, Cialdini Pitch Optimizer, Crucial Dialogue Coach) with executive templates and .docx/.xlsx export scripts.",
-      "version": "1.0.0",
+      "description": "Six skills for consulting delivery: engagement router, pre-mortem and business case audit, stakeholder threat map, pitch teardown, difficult conversation script, and board-ready deliverable format. Cross-runtime: Claude Code, Codex CLI, Antigravity, Hermes.",
+      "version": "2.0.0",
       "author": {
         "name": "kampar"
       },
